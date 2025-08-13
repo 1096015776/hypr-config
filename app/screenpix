@@ -1,0 +1,11 @@
+#!/bin/bash
+# 选择区域并显示尺寸
+GEOMETRY=$(slurp)
+echo "选择的区域: $GEOMETRY"
+
+# 提取尺寸信息
+WIDTH=$(echo $GEOMETRY | cut -d' ' -f2 | cut -d'x' -f1)
+HEIGHT=$(echo $GEOMETRY | cut -d' ' -f2 | cut -d'x' -f2)
+
+echo "宽度: ${WIDTH}px, 高度: ${HEIGHT}px"
+hyprctl notify -1 4000 "rgb(ff1ea3)" "宽度: ${WIDTH}px, 高度: ${HEIGHT}px"
