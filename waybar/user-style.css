@@ -1,0 +1,14 @@
+/* User custom styles */
+@define-color main-bg rgba(255,255,255,0);
+@define-color main-fg rgba(255,255,255,0.8);
+
+@define-color wb-act-bg rgba(255,255,255,0.2);
+@define-color wb-act-fg rgba(255,255,255,0.6);
+
+@define-color wb-hvr-bg #eceff4;
+@define-color wb-hvr-fg #4c4f69;
+@define-color bar-bg rgba(0,0,0,0.15);
+
+window#waybar{
+  box-shadow: inset 1px 1px 8px 0px #81a1c1; 
+}
